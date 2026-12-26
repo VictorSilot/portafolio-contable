@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3394 >>
+stream
+BT /F2 16 Tf 42 800 Td (VÍCTOR MANUEL CASADO SILOT) Tj ET
+BT /F2 10 Tf 42 785 Td (Desenvolvedor Java Júnior | Analista de TI Júnior | Suporte Técnico Júnior) Tj ET
+BT /F1 9 Tf 42 770 Td (Campo Grande, MS | \(67\) 99203-2925 | victorcasadosilot@gmail.com) Tj ET
+BT /F1 9 Tf 42 757 Td (LinkedIn: linkedin.com/in/victorsilot | GitHub: github.com/VictorSilot) Tj ET
+BT /F1 9 Tf 42 744 Td (Portfólio: portfolio-victorsilot.vercel.app) Tj ET
+BT /F2 11 Tf 42 716 Td (RESUMO PROFISSIONAL) Tj ET
+BT /F1 9 Tf 42 701 Td (Desenvolvedor com experiência prática em projeto colaborativo \(Hackathon ONE + Alura\), APIs REST,) Tj ET
+BT /F1 9 Tf 42 688 Td (integração com inteligência artificial e Oracle Cloud Infrastructure \(OCI\). Formação no Programa) Tj ET
+BT /F1 9 Tf 42 675 Td (ONE \(Oracle + Alura\) e trajetória anterior de 10 anos como contador e auditor.) Tj ET
+BT /F2 11 Tf 42 647 Td (HABILIDADES TÉCNICAS) Tj ET
+BT /F1 9 Tf 42 632 Td (Back-end: Java, Spring Boot, Python, Django, C, APIs REST.) Tj ET
+BT /F1 9 Tf 42 619 Td (Front-end: HTML, CSS, JavaScript, TypeScript, React.) Tj ET
+BT /F1 9 Tf 42 606 Td (Inteligência Artificial: integração de APIs de IA, Python para serviços de IA, NLP, integração de) Tj ET
+BT /F1 9 Tf 42 593 Td (modelos inteligentes, engenharia de prompt.) Tj ET
+BT /F1 9 Tf 42 580 Td (Dados e infraestrutura: PostgreSQL, MySQL, SQLite, Supabase, OCI, Docker, Kubernetes, Linux,) Tj ET
+BT /F1 9 Tf 42 567 Td (Git, GitHub, Postman.) Tj ET
+BT /F2 11 Tf 42 539 Td (EXPERIÊNCIA PROFISSIONAL) Tj ET
+BT /F2 10 Tf 42 524 Td (Desenvolvedor Java - Hackathon ONE + Alura | 2025-2026 \(aprox. 6 semanas\)) Tj ET
+BT /F1 9 Tf 42 509 Td (- Colaboração com desenvolvedores Java e analistas de dados em solução integrada com OCI e IA.) Tj ET
+BT /F1 9 Tf 42 496 Td (- Desenvolvimento e integração de APIs REST e de serviços com inteligência artificial.) Tj ET
+BT /F1 9 Tf 42 483 Td (- Boas práticas de desenvolvimento e arquitetura de software em equipe multidisciplinar.) Tj ET
+BT /F2 10 Tf 42 470 Td (Soldador Industrial - SF Forma, Campo Grande/MS | 2025-atual) Tj ET
+BT /F2 10 Tf 42 455 Td (Corretor de Imóveis | 2020-2023) Tj ET
+BT /F2 10 Tf 42 440 Td (Contador e Auditor - Astigal, Havana | 2008-2018) Tj ET
+BT /F1 9 Tf 42 425 Td (- Contabilidade, auditoria, contas a pagar/receber, conciliação e Excel.) Tj ET
+BT /F2 11 Tf 42 397 Td (PROJETOS) Tj ET
+BT /F1 9 Tf 42 382 Td (SentimentAPI: API REST de análise de sentimentos \(Java, Spring Boot, PostgreSQL\).) Tj ET
+BT /F1 9 Tf 42 369 Td (Plataforma imobiliária: React, TypeScript, Supabase, deploy Vercel.) Tj ET
+BT /F2 11 Tf 42 341 Td (FORMAÇÃO E CERTIFICAÇÕES) Tj ET
+BT /F1 9 Tf 42 326 Td (1. Bacharelado em Engenharia de Software - Anhanguera Unopar \(2 semestres, 2025-2026\)) Tj ET
+BT /F1 9 Tf 42 313 Td (2. Programa ONE - Oracle Next Education \(Oracle + Alura\), concluído em 2025) Tj ET
+BT /F1 9 Tf 42 300 Td (3. Cibersegurança - Programa Hackers do Bem / DIO, em andamento) Tj ET
+BT /F1 9 Tf 42 287 Td (4. Oracle Cloud Infrastructure \(OCI\) - certificação de fundamentos) Tj ET
+BT /F1 9 Tf 42 274 Td (5. Bacharelado em Ciências Contábeis - Unifatecie, em andamento \(conclusão em 2029\)) Tj ET
+BT /F1 9 Tf 42 261 Td (6. Técnico em Contabilidade - I.P.E. Andrés Luján Vázquez, Havana \(2004-2008\)) Tj ET
+BT /F2 11 Tf 42 233 Td (IDIOMAS) Tj ET
+BT /F1 9 Tf 42 218 Td (Espanhol nativo | Português fluente | Inglês básico.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003697 00000 n 
+0000003794 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3896
+%%EOF
